@@ -1,0 +1,4 @@
+test_case,expected_result,observed_result,result
+Normal case,NORMAL,NORMAL,PASS
+Empty input,ERROR: no records,ERROR: no records,PASS
+Negative threshold,ERROR: threshold must be >= 0,ERROR: threshold must be >= 0,PASS
